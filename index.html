@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f4f1e6" />
+  <meta name="description" content="Contractor Calc — feet-inch construction calculator for concrete, stairs, and layout." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Contractor Calc" />
+  <title>Contractor Calc</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem('claussen-calc-v1') || '{}');
+      if (saved.theme === 'dark') document.documentElement.dataset.theme = 'dark';
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta && saved.theme === 'dark') meta.setAttribute('content', '#12110e');
+    } catch (e) {}
+  </script>
+  <script type="module" crossorigin src="./assets/index-JEam06Vr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CFYaLkMk.css">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>Contractor Calc needs JavaScript. Everything stays on this phone — nothing is uploaded.</noscript>
+</body>
+</html>
